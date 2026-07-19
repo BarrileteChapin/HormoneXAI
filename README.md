@@ -11,8 +11,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
-  <img src="https://img.shields.io/badge/Streamlit-Research%20workspace-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit research workspace">
-  <img src="https://img.shields.io/badge/Use-Research%20only-5A45CB" alt="Research use only">
 </p>
 
 <p align="center">
@@ -21,9 +19,6 @@
 
 > **Research-use only.** HormoneXAI is not a medical device and must not be used for diagnosis, treatment, fertility decisions, or individual clinical advice.
 
-<p align="center">
-  <img src="Design/stitch_hormonal_state_analytics/images/screen.png" alt="HormoneXAI research workspace interface" width="100%">
-</p>
 
 ## What HormoneXAI does
 
